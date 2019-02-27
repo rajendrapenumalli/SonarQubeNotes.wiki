@@ -4,6 +4,16 @@
 ![SonarQubeFlow](https://github.com/rajendrapenumalli/SonarQubeNotes/blob/master/jenkins-makale-cizimi.jpg)
 
 1. Jenkins
+   1. Install Jenkins Plugin: SonarQube
+   1. Jenkins Configuration
+    Go to Manage Jenkins >>cofiguring the system, Search SonarQube servers section, 
+    Check “Enable injection of SonarQube server” and click “Add a SonarQube installation” button
+
+
+
+
+1. Sonar Qube Server
+
 1. Build Software
 1. Running tests with Jacoco test coverage report
 1. Running SonarQube analysis
