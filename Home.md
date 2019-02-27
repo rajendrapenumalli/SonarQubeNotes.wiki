@@ -82,3 +82,4 @@ junitPlatformTest {
 ### References:
 1. https://www.sonarqube.org/downloads/
 2. https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner+for+Jenkins#AnalyzingwithSonarQubeScannerforJenkins-GlobalConfiguration
+3. https://www.sonarsource.com/products/codeanalyzers/sonarjava.html
