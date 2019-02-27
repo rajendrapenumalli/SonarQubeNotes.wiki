@@ -9,8 +9,49 @@
 1. Sonarqube Server
    1. Based on Plugins -40 Plugins Available
 
+### SonarQube 7 Axes Cover:
+* SonarQube is an open platform to manage code quality. 
+* 7 axes:  
+   1. Duplicated code
+   1. Coding standards
+   1. Unit tests
+   1. Complex code
+   1. Potential bugs
+   1. Comments
+   1. Design and architecture
+
+### Jenkins Plugins and Configuration
 
 
 
+### Docker Image SonarQube Community
+```
+docker pull sonarqube 
+docker run -d --name sonarqube -p 9000:9000 -p 9092:9092 sonarqube
+```
+
+### junit5-jacoco-build.gradle
+```
+apply plugin: 'jacoco'
+
+jacoco {
+    toolVersion = '0.7.9'
+    applyTo junitPlatformTest
+}
+
+jacocoTestReport {
+    afterEvaluate {
+        classDirectories = files(classDirectories.files.collect {
+            fileTree(dir: it, exclude: ['**/Main*'])
+        })
+    }
+}
+
+junitPlatformTest {
+    jacoco {
+        destinationFile = file("${buildDir}/jacoco/test.exec")
+    }
+}
+```
 ### References:
 1. https://www.sonarqube.org/downloads/
