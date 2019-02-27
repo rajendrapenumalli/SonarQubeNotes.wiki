@@ -1,4 +1,5 @@
 * Sonar is an open source code quality management tool
+* SonarQube is a web-based application which is used for centralized management of code quality
 
 ![SonarQubeFlow](https://github.com/rajendrapenumalli/SonarQubeNotes/blob/master/jenkins-makale-cizimi.jpg)
 
