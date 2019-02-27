@@ -36,7 +36,9 @@ Note: Docker image uses an embedded H2 database (not suitable for production)
 * Start sonar qube container instance
 * Launch Application
 * login with default credentials : admin/admin
-* Go to Admin Page
+![sonarqube_menu_bar.png](https://github.com/rajendrapenumalli/SonarQubeNotes/blob/master/sonarqube_menu_bar.png)
+* Go to Administrator Page(Last Item in Above menu bar)
+
 * Create a new User
 * Generate a token
 
