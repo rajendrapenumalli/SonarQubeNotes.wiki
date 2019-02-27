@@ -38,11 +38,20 @@ Note: Docker image uses an embedded H2 database (not suitable for production)
 * login with default credentials : admin/admin
 ![sonarqube_menu_bar.png](https://github.com/rajendrapenumalli/SonarQubeNotes/blob/master/sonarqube_menu_bar.png)
 * Go to Administrator Page(Last Item in Above menu bar)
-
 * Create a new User
+
+![Users_menu_item](https://github.com/rajendrapenumalli/SonarQubeNotes/blob/master/Users_menu_item.png)
+
+![Create_User](https://github.com/rajendrapenumalli/SonarQubeNotes/blob/master/Create_User.png)
+
 * Generate a token
 
+![CreateToken](https://github.com/rajendrapenumalli/SonarQubeNotes/blob/master/testcoeveragereport.png)
 
+* Download SonarQube Java Plugin **Sonarjava** from https://docs.sonarqube.org/display/PLUG/Plugin+Library
+![Sonarjava]
+
+![Sonarplugin](https://github.com/rajendrapenumalli/SonarQubeNotes/blob/master/https_docs.sonarqube.org_display_PLUG_Plugin_Library.png)
 
 
 ### junit5-jacoco-build.gradle
