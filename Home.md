@@ -1,3 +1,5 @@
+* Sonar is an open source code quality management tool
+
 ![SonarQubeFlow](https://github.com/rajendrapenumalli/SonarQubeNotes/blob/master/jenkins-makale-cizimi.jpg)
 
 1. Jenkins
@@ -52,7 +54,7 @@ Note: Docker image uses an embedded H2 database (not suitable for production)
 ![Sonarjava]
 
 ![Sonarplugin](https://github.com/rajendrapenumalli/SonarQubeNotes/blob/master/https_docs.sonarqube.org_display_PLUG_Plugin_Library.png)
-
+![sonarjavapluginpage](https://github.com/rajendrapenumalli/SonarQubeNotes/blob/master/sonarjavapluginpage.png)
 
 ### junit5-jacoco-build.gradle
 ```
@@ -79,3 +81,4 @@ junitPlatformTest {
 ```
 ### References:
 1. https://www.sonarqube.org/downloads/
+2. https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner+for+Jenkins#AnalyzingwithSonarQubeScannerforJenkins-GlobalConfiguration
