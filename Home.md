@@ -35,6 +35,9 @@ Note: Docker image uses an embedded H2 database (not suitable for production)
 ### Configuring Sonar Qube Server
 * Start sonar qube container instance
 * Launch Application
+* login with default credentials : admin/admin
+* Go to Admin Page
+* Create a new User
 * Generate a token
 
 
