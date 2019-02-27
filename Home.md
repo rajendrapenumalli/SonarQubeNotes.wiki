@@ -10,6 +10,7 @@
    1. Based on Plugins -40 Plugins Available
 
 ### SonarQube 7 Axes Cover:
+* SonarQube used to analyze Java files
 * SonarQube is an open platform to manage code quality. 
 * 7 axes:  
    1. Duplicated code
@@ -29,6 +30,15 @@
 docker pull sonarqube 
 docker run -d --name sonarqube -p 9000:9000 -p 9092:9092 sonarqube
 ```
+Note: Docker image uses an embedded H2 database (not suitable for production)
+
+### Configuring Sonar Qube Server
+* Start sonar qube container instance
+* Launch Application
+* Generate a token
+
+
+
 
 ### junit5-jacoco-build.gradle
 ```
