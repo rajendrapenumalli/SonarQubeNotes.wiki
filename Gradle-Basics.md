@@ -1,0 +1,31 @@
+### Prerequisites
+```
+$ java -version`
+  java version "1.8.0_121"`
+```
+### Install Gradle
+```
+$ mkdir /opt/gradle
+$ unzip -d /opt/gradle gradle-5.5.1-bin.zip
+$ ls /opt/gradle/gradle-5.5.1
+```
+
+### Configure your PATH environment variable
+```
+$ export PATH=$PATH:/opt/gradle/gradle-5.5.1/bin
+```
+
+### Verify Git Version
+
+```
+$ gradle -v
+
+------------------------------------------------------------
+Gradle 5.5.1
+------------------------------------------------------------
+```
+
+### Gradle Wrapper
+
+
+
