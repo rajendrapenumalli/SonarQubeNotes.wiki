@@ -27,13 +27,25 @@ Each Gradle tasks contains a lifecycle (with multiple phases)
     task hello {
          doFirst {
               println " Sett Up Method"
-      }
+         }
       }
 
-#### Sample-2 with teardown method
+#### Sample-3 with teardown method
 
     task hello {
          doLast {
               println " teardown Up Method"
+         }
       }
+
+#### Sample-4 with setup and teardown method
+
+    task hello {
+         doFirst {
+              println " Sett Up Method"
+         }
+
+         doLast {
+              println " teardown Up Method"
+         }
       }
