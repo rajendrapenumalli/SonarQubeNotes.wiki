@@ -1,0 +1,39 @@
+Gradle Build File
+
+Default Name: build.gradle
+
+build.gradle file contains 
+   * plugins <optional>
+   * properties <optional and can be referenced from external gradle.properties file>
+   * dependencies <optional>
+   * tasks <must>
+
+### About Gradle Tasks
+Each Gradle tasks contains a lifecycle (with multiple phases)
+  * Configuration Phase
+  * Initialisation Phase
+  * Methods that will call in the first and last with method body
+
+### build. gradle file Samples
+
+#### Sample-1  
+
+     task hello {
+           println 'Hello Gradle'
+     }
+
+#### Sample-2 with setup method
+
+    task hello {
+         doFirst {
+              println " Sett Up Method"
+      }
+      }
+
+#### Sample-2 with teardown method
+
+    task hello {
+         doLast {
+              println " teardown Up Method"
+      }
+      }
