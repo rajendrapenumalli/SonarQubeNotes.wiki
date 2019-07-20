@@ -49,3 +49,10 @@ Each Gradle tasks contains a lifecycle (with multiple phases)
               println " teardown Up Method"
          }
       }
+
+##### Running task : gradle -q hello
+
+#### Gradle Project 
+
+   * By default, Gradle uses the directory name as project name. 
+   * It  can be changed by creating a settings.gradle file in the directory which specifies the project name.
