@@ -72,3 +72,5 @@ Each Gradle tasks contains a lifecycle (with multiple phases)
                println 'Hello Gradle'
            }
      }
+
+##### This file can be executed 'gradle project' command
