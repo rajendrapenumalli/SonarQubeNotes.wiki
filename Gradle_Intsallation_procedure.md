@@ -15,7 +15,7 @@ $ ls /opt/gradle/gradle-5.5.1
 $ export PATH=$PATH:/opt/gradle/gradle-5.5.1/bin
 ```
 
-### Verify Git Version
+### Verify Gradle Version
 
 ```
 $ gradle -v
