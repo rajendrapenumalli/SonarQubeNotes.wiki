@@ -5,6 +5,7 @@ $ java -version`
 ```
 ### Install Gradle
 ```
+wget https://services.gradle.org/distributions/gradle-5.5.1-bin.zip -P /tmp
 $ mkdir /opt/gradle
 $ unzip -d /opt/gradle gradle-5.5.1-bin.zip
 $ ls /opt/gradle/gradle-5.5.1
